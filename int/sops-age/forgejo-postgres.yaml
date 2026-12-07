@@ -1,0 +1,43 @@
+apiVersion: v1
+data:
+    database: ENC[AES256_GCM,data:Z84Wj4el3LvRW6l7,iv:9U0bs8YdVjWaApFtuPhIrL3zZifa7nrBedJDv9bGV4A=,tag:4GeGjMaPemPz4BXpa1aGjA==,type:str]
+    host: ENC[AES256_GCM,data:KIAT25M+NDIORNSO3MitaPWQ0qD2NTMO,iv:zgyj3wlp8gJ3AqhYttjCJV6WLXtsK6cc4I7jxZw6lqA=,tag:S7F/U7MA7vnyLyxB1HMJpQ==,type:str]
+    password: ENC[AES256_GCM,data:7MNdmlq3HcGEHvaI,iv:vZJ165vZOPrNjikNjT+Z79o9axuZpVNKj5Ytue8FWLc=,tag:il1k0uViCVQlvK7Swu1new==,type:str]
+    type: ENC[AES256_GCM,data:TnaKKLuVh38zHrLi,iv:6Etu79sN2ah08fVJY2JPA4Ra4NdU5lywq/ye5Sc7i4w=,tag:WQSAyr85zr+bt2/Iw8bdOw==,type:str]
+    username: ENC[AES256_GCM,data:kzYcoXrvXA/w43dk,iv:yJlVcQuui05f03RVvltrUp+ID6NRQsrJBCIsgLDeDas=,tag:JxTprJDBzvduWd6bralv1A==,type:str]
+kind: Secret
+metadata:
+    labels:
+        postgres-provisioner.io/instance: main
+        postgres-provisioner.io/managed: "true"
+    name: forgejo-postgres
+    namespace: platform
+sops:
+    kms: []
+    gcp_kms: []
+    azure_kv: []
+    hc_vault: []
+    age:
+        - recipient: age1mqtfy7qnvac57dm6dp3k6w3cf2m367gx502d6nl8fykv847u0gnssgkcpy
+          enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSAwWEJlVTAwV0QrTi9XNXNV
+            SkJrVHQ3bEFNdXB0U1YxZDNiYmd5dWZyRVRjCm1HOTN1UmpWQlFaUldPdE5oSGlp
+            RzhVQnFjK1Q4ZVNhVENkZ3JTN2ZsN1kKLS0tIGNkNGRLQThCcUE0QnpEL200T3dS
+            SldPVVlSNm1hTElBSytWU2JtOFhzYzgKwAdV04FEdleBij2RFrTBaXfiSz4VgqOT
+            u0O8Wp/1OrWmbr8hzoMqudGYigoKCLBO0PhZWhfRfhiFCrTCcWCQ4Q==
+            -----END AGE ENCRYPTED FILE-----
+        - recipient: age17p0tpa9akvns84dy28jaujch4z3qrzltr6x9s7l5frdussrdnqqszcv9hc
+          enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSAzYWxrV2pNRlZwaE9IZUVM
+            WjZuaVNTVTVJOEtJN1JFK2N5dGpBRFJ6WlNFCnBMYmJQZ3Q1eHBveDJNeTJSRXdG
+            eUpGY3Foc2pId1ZMQkZwMHJIN3JqL1EKLS0tIGExTjVoN0tHSG5DSUl5aXk0c2hn
+            UTNrbFRiZUdKQ3I0M0t6RFd2WmJCTlEKtSxoY0jM+Y6ZehFiWwodGMrEbOLx0lYj
+            9w9kyr0VcbgeiXXr9e55qEUBeoXZ2SonraOeFjK4wGIbTiWcrQ5luQ==
+            -----END AGE ENCRYPTED FILE-----
+    lastmodified: "2026-12-07T04:17:55Z"
+    mac: ENC[AES256_GCM,data:G/8qFClTGuUyF6xD1tTK1ZdGLZqHXGKQ+tJnGlb78ukTJHgjAOqTmGt03xb2qCS0wVX4hcgU3B8zGNI/65sw3nMT1ODxY4uKQgCcpK6dwvYdVy4fMLEGXXOTN31gvPUDv8NzsjkZkBcLTdnHcGpuS+Zdz2bRf4qugZNhy91SCrc=,iv:fJx2UprbHghxOF4hte6/PymYWKl43AMdc2jP3Plbxxc=,tag:Nci3XIxnAJSRyMbJD9RypA==,type:str]
+    pgp: []
+    encrypted_regex: ^(data|stringData)$
+    version: 3.9.0

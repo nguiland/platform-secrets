@@ -1,0 +1,37 @@
+apiVersion: v1
+data:
+    password: ENC[AES256_GCM,data:8gsyMUg6/bwM3ILHFw1X0w==,iv:dVKphhNqjT96kKqDX4kSlpQhujLqN1H99Yc4jxUnVbU=,tag:q6n5LARJN5G68P3VwJ19Vw==,type:str]
+    username: ENC[AES256_GCM,data:nwCnjCarPE3mmAd3,iv:KvT8HROtdFUiYJNX8EQkhJzLvTLCT9N8WCzzzSaX7uU=,tag:9CUBwZE6dqzQ8XDUhv0GqA==,type:str]
+kind: Secret
+metadata:
+    name: postgres
+    namespace: platform
+sops:
+    kms: []
+    gcp_kms: []
+    azure_kv: []
+    hc_vault: []
+    age:
+        - recipient: age1mqtfy7qnvac57dm6dp3k6w3cf2m367gx502d6nl8fykv847u0gnssgkcpy
+          enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBUS2NwMW1Db3M4ZnpHM2ZK
+            M2t5ZG9ROTRPRzFyZnZUSHJUak8xQm0rd0U0CkxZMmxJMGVWOHRJQkNlRUx5TkRh
+            Qk00WFhiMExsbzRvNlBBMCtib2xsamsKLS0tIGw1U0pZVG9Vc1NlY21ZN3hBN0xC
+            SU5uNG5QVElvMHJobjBJQVRCQ3o3L28KVVcZY5qEf4Z+clayQrh5gSAFleegUX4K
+            VBKx/gr+xDRWsXc3y8yWzuyaPOHzHNA7hnggIavT7xBM99h9cFCzJg==
+            -----END AGE ENCRYPTED FILE-----
+        - recipient: age17p0tpa9akvns84dy28jaujch4z3qrzltr6x9s7l5frdussrdnqqszcv9hc
+          enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBOdm51YnM4VzZ5MlZ4cHZo
+            dW5TdXJiNDBMQW02S1N2dHdnTkpqcDF3MGo0CkE5UCtBQm81eGJZcXc5YzQ1R2M2
+            ekxwS3czd0kxZktsYlhmOUJnekt6N0UKLS0tIGN0TFJ1d3BrSzlubXNxbW4vakU3
+            Ym9kYWZyZGpQWUVQajViMWp1eERtdkkKdsWQZJQ8+n+HMr0lBbHRB6ACwTXIGO9d
+            cj41brGARnjqHkhe9iYm4kdmtLZKr9Gwnim7j1Z0aXePS3SgUGxNDQ==
+            -----END AGE ENCRYPTED FILE-----
+    lastmodified: "2026-12-07T04:17:56Z"
+    mac: ENC[AES256_GCM,data:C/GHAZR/j35gw/cQEGqkMnB74p6bn900eFhXW+UCL+8vnZprmmt6BLV2dOtG/Ppvoech7c5JpfmRmklTYZsl4+fJgyyQJn2NKxDZRkkGZKRNBNuEakS3ja4VhnkNJE7Bq3jYv5GVO6eu5zGnxhsxM4N/l+KDyt3PET3wEwbVARs=,iv:9B00sauPO+1XYc5zXeICiPjHgBPrzoyrvR7tdCenGPU=,tag:UTeOSI0MII2xmGn3oZ7oUA==,type:str]
+    pgp: []
+    encrypted_regex: ^(data|stringData)$
+    version: 3.9.0

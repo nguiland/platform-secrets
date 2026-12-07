@@ -1,0 +1,37 @@
+apiVersion: v1
+data:
+    password: ENC[AES256_GCM,data:po3WW3B1nKVeIvjjJ9ELYA==,iv:aFMgWzxjcQmkVcoKi0DB8EIVJ4ITehF5bge7zUS4MEU=,tag:7XjOPVX4BYKBvGiGH3+ygA==,type:str]
+    username: ENC[AES256_GCM,data:wAPnJawNz7mXyker,iv:P1i8huR9o04XXtgJk0Ulg/N7XScqUKOddJAm8//Jm5Q=,tag:1hc9uV3zpXutKuN5cPGs5A==,type:str]
+kind: Secret
+metadata:
+    name: keycloak-admin
+    namespace: platform
+sops:
+    kms: []
+    gcp_kms: []
+    azure_kv: []
+    hc_vault: []
+    age:
+        - recipient: age1mqtfy7qnvac57dm6dp3k6w3cf2m367gx502d6nl8fykv847u0gnssgkcpy
+          enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSAxRXpTNnhQNGdSak5KM3Iv
+            elozSUVjNWFXVXV6ajRveHk1N29IYkJvVGtFCmNSWG85QW5FVlNnWGFRaVM0OXhk
+            WG4vUmF3WDFRZkpXQUJoWHkrTndYRlkKLS0tIFdTRE4xMmJ4WE5TVFlWOGJ4M2Uv
+            MWVIRFQrUzF0R2NHa0IrcVZtZkR5REkKaA9rxFdU/y/MYIHql3Wi0eH9sGPT3h5A
+            22CBdyHuY8tGtqTrTjiEMGifKQ2gLKbp/g289ABeJP/O2N2f9eLO/g==
+            -----END AGE ENCRYPTED FILE-----
+        - recipient: age17p0tpa9akvns84dy28jaujch4z3qrzltr6x9s7l5frdussrdnqqszcv9hc
+          enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSAza0cvdmh3RUdqbmZFSjBE
+            TTNEaUwvc0RQTnQ5SHdtTCsxZVNHNnVMSkIwClk3bnQrbzJQSUw4VlZVRVRhOURu
+            REprajFCMFdoOFJjRUVoZzJUcFUrT1EKLS0tIFExbjFzZ2d1YjNhMDhNODY1UFph
+            bDNacDZkSzMrcytmRkVSdVRER2ZaeEEKZLg+iTn665wAZEnkG+IJhNAo/sdlVqd+
+            sRS7359fTL+8yX+7im0b9uz1sbcoUiHwFPFAYBiq7PxJj5IeTEypEQ==
+            -----END AGE ENCRYPTED FILE-----
+    lastmodified: "2026-12-07T04:17:55Z"
+    mac: ENC[AES256_GCM,data:nhsd/fW8fZvhUB2Shmoch8Jeebe7eVwtsllZDOTjjVC7quFzWCV5IkPVfVYt24av6D1QYPTsoZ/vus2GNUvai60kmpJ4+TikXtJLcnA1srEoMxKEwQKkX4HoYJLvO3F6pJfl2/Q0W4NZ7KmENLuculUN9nRtvvGqD9ztGz5oC5U=,iv:MWD2EPvPC/OBd8ZIhgBtRSXDvWXCLDZVX9mTww37fxA=,tag:Q9PoSWViq5MzMCoGrEsBEg==,type:str]
+    pgp: []
+    encrypted_regex: ^(data|stringData)$
+    version: 3.9.0

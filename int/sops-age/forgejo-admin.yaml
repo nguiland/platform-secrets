@@ -1,0 +1,37 @@
+apiVersion: v1
+data:
+    password: ENC[AES256_GCM,data:IYN9u9dN9sLxWqFu,iv:B+mwencKstEb/sniBMhgUzegk3jVK+0NYy3zuVV2k9Q=,tag:64srDhPLftHU6FoGyEK98A==,type:str]
+    username: ENC[AES256_GCM,data:b3D613Mvk8dN31WR,iv:ALJRbYLGwc19RVXREPh7hDSSJDMEla0M/gk/3OQzy1Q=,tag:79MVp2dOR5gU/cEOwiIr3w==,type:str]
+kind: Secret
+metadata:
+    name: forgejo-admin
+    namespace: platform
+sops:
+    kms: []
+    gcp_kms: []
+    azure_kv: []
+    hc_vault: []
+    age:
+        - recipient: age1mqtfy7qnvac57dm6dp3k6w3cf2m367gx502d6nl8fykv847u0gnssgkcpy
+          enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBOWW5IUEdzN3U2aGFDSGRo
+            elFLbkU2ajBlUEVhNUs3ZGtOYk9LZ0Y3T2dzClJlWS9CSlFkSEwrM08zZmg2Rkc2
+            OXA4dmR4LzJXZ2xiK3VvSTNEYW1Bc0UKLS0tIG9qcWxjRTlXY3BVcGc3OU1reGRP
+            cTh4andYaU16QWRoSkV3OC9rSi9tS2MKd4ICOi3LYtDUVKoGNw2vczAEQyg2o1i8
+            jcSxsY0HlRPhK0l3r4rOYQb76QNSP3422N3oLAT2QK7ZKnze9L4ERA==
+            -----END AGE ENCRYPTED FILE-----
+        - recipient: age17p0tpa9akvns84dy28jaujch4z3qrzltr6x9s7l5frdussrdnqqszcv9hc
+          enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSByT010UDRvUS8wRlFFbWJl
+            K05tZHR2YWQ0TWVOTGVodnpWdHRMR1JLWUdVCmI1aVRBRWJ4dVJWL05pWmRsL1BK
+            eExBa0dxbDYwMzFadWJYTkVrWTRKcXcKLS0tIFhkd1lSMFBZZ2taOVR3TVdXd2dW
+            dGlzb2RKeGMrREdhZGdMTVpMRFRIbGcK/a8TSCpbsLZwWJVrvuymp83RxeFJgHRF
+            aSuVyylvrZ48xw9NwqzPpnvIuYCSoFPpme5JRXXK/ZH0g9dhb3S/og==
+            -----END AGE ENCRYPTED FILE-----
+    lastmodified: "2026-12-07T04:17:55Z"
+    mac: ENC[AES256_GCM,data:uI8Qhc6C3GYUU7oBcXg814WF7S3kpOfEAEVdfZmscCK14QgMGYqnAHo2oHT74dcXtR59Dc27pbxl1xzGMKz4kkVYm2ACls9NK8eabt6PtIy47OUnsirSwtN7ril+iaBUoI131ANXFjLtY5JQVxohQXGE3RM9ULlwM8g0qp9g5EQ=,iv:ywPVMLXmQ1bzwA5nWhJCpposx0TwuQ8st5hXIYv0ynw=,tag:h0zIh0q+R7ojEjkBSTciKg==,type:str]
+    pgp: []
+    encrypted_regex: ^(data|stringData)$
+    version: 3.9.0

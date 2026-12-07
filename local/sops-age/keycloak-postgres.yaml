@@ -1,0 +1,43 @@
+apiVersion: v1
+data:
+    database: ENC[AES256_GCM,data:u48jupOyYNBZ/DDF,iv:ZqE8Sls1vCxnkdpewI1Y5CmjnNtlxt4vVM67BveUdaY=,tag:bg9i2LqhzoMTbTtdOM9k0g==,type:str]
+    host: ENC[AES256_GCM,data:6o8/FfPEHKzRJF9qH7iI0BndC1WbtKPG,iv:2gsDI+dTGlfj2ywBnvAjtRLy4mxIX1m64Zk14hdAbII=,tag:GgbUZsxJXqHHQoDbuA8heg==,type:str]
+    password: ENC[AES256_GCM,data:8BHqYqK/Y6c7hlR0,iv:7pqTux1k+sDnhFl7GJJ0TC+DpcoD04nOXXnjLnIge0s=,tag:FVXzvs6zSJBZLwPO8KE1Og==,type:str]
+    type: ENC[AES256_GCM,data:HD+FMweKH0ux3AEY,iv:tLLdzKgIZbicVi0lakwCv205h8oG+gsWnpnBNAc0J5U=,tag:brovtHFkVpG7z5/PWcDogw==,type:str]
+    username: ENC[AES256_GCM,data:ILIdfRd8Hpl52eMh,iv:TYpj5OmxJBAtwrxo8Y5o4UmoWzYiNaimlFLI5SbED7g=,tag:6bw7HwFb0pAuDm7XEEXB1w==,type:str]
+kind: Secret
+metadata:
+    labels:
+        postgres-provisioner.io/instance: main
+        postgres-provisioner.io/managed: "true"
+    name: keycloak-postgres
+    namespace: platform
+sops:
+    kms: []
+    gcp_kms: []
+    azure_kv: []
+    hc_vault: []
+    age:
+        - recipient: age1mqtfy7qnvac57dm6dp3k6w3cf2m367gx502d6nl8fykv847u0gnssgkcpy
+          enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSB2anFqQnMwc0U1Q09OclMr
+            SXdxanBoQ1JFcTlta2RFcnd1OGxWYStLNmpVCjRxMko5YzVYcklOQ25nZEw5U2dj
+            eE91Yjk4dStPTFJNcmtleHJFSlZNNmcKLS0tIFZERExWVXROR05NMGNpeTlkc0hQ
+            TUFTZ3Z2RmY1cXgvbEdvakg0MXNpZ2MKUPhBFNP74AqVCfreIu697bvb0SOOd/96
+            uxiBrFDR7zyPOxVliUuT35ZPFOJ5PExQFH7SPDYSJG8gpn22Lvi9gQ==
+            -----END AGE ENCRYPTED FILE-----
+        - recipient: age17p0tpa9akvns84dy28jaujch4z3qrzltr6x9s7l5frdussrdnqqszcv9hc
+          enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBiaEIwazJjNkJoa0hKNDZE
+            KzlOVUptaDB6SUtpMG54eHViaVVEeFVVTlU4CnQ2UWd5b2hsQXF2L0tUU2dCcEF4
+            eEFGUjRuUUM2ckRkeldjSlRJR0l2dXMKLS0tIEo5N1FvRFd4SmVQYXkwQVdjUUg5
+            T0psTXNXaXVHN1A0Z1NibWVPQWtwVDQKxzbmLKN4DGrtw8ix7KgmPJ5O3KJHwJQw
+            gH98T8anOG8rZ4EOF+/D2UtEiQGm7K5tT616M0UlzrXW0oMJDNVkDw==
+            -----END AGE ENCRYPTED FILE-----
+    lastmodified: "2026-12-07T04:17:55Z"
+    mac: ENC[AES256_GCM,data:I1/GhEF3ACtJsYEbcDjNwL71igC900mM7ok8PILgKSMUaFEZ8c4KJ//uC9a0k7hMWkEtzqNmOmkf24dUZYhFacMSb8RXjn0YugtkLAPeSGcEvmCEoqE4MAEx4pdP7jdPvtifMmjlCUSxxZi1xNeualr7kiJMHaUGyslztHokqt4=,iv:638TXq2ueQcUtDoWgDDVWFb1BalC8cQdfW18sISF2N0=,tag:IlLSSu32WaIUAAF2mdbeXQ==,type:str]
+    pgp: []
+    encrypted_regex: ^(data|stringData)$
+    version: 3.9.0

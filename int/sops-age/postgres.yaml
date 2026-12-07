@@ -1,0 +1,37 @@
+apiVersion: v1
+data:
+    password: ENC[AES256_GCM,data:a9r91t8BoP8HuXWVQJyzLaTDjwkNzTgV,iv:L3rgmHpa58+FyQBAuc9BA2B5nV5BiNzzDGFi7EFAjKo=,tag:/6bWPx7TG7gLTW7JZPOLeg==,type:str]
+    username: ENC[AES256_GCM,data:ZzVL6701x2Iin1m5,iv:BEkhUQxyYY2rypwE3PJYvLqSEa8nghyy1mEgsJKw7Mc=,tag:q15BGSFnB7E/01G1l0be0w==,type:str]
+kind: Secret
+metadata:
+    name: postgres
+    namespace: platform
+sops:
+    kms: []
+    gcp_kms: []
+    azure_kv: []
+    hc_vault: []
+    age:
+        - recipient: age1mqtfy7qnvac57dm6dp3k6w3cf2m367gx502d6nl8fykv847u0gnssgkcpy
+          enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBnV0J6WGdQY1dVVEhGQXJS
+            cG9MdlZmY3oxcmdqZ1hjZHJXQXExb1NhZ0NNCnRIVkZyWGdBYVhuQ2UvSWloQlgx
+            SmZnVDVTVmovNHhRc3BlWnc1RTdwZTQKLS0tIGRBbzEra2VuZzViUU9Rc1pvR0FX
+            RGYwNnBoWDkwK2dEYnpnVWZUeDIveGMKM9ql5kxboWXHhZpPlqCBZgfslQzy4ji/
+            toJ6qX2EU4NFLv31Fs/ULqsctXOsSeNrlYoU1145ocDEYRkV/+qqGw==
+            -----END AGE ENCRYPTED FILE-----
+        - recipient: age17p0tpa9akvns84dy28jaujch4z3qrzltr6x9s7l5frdussrdnqqszcv9hc
+          enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBqczlSYlp0ZFFkZXZsdkVx
+            eFJLa3pVYjEwamhuYTIrSzdYZXNNTVRmSWowCnpVUFBTeE9vdGcyd09tcjVVclFr
+            bXZXTWNpVmdUMUJtZENzKzdaS1IwOWMKLS0tIG15RUl2VEhVQktzZ0dDaTFmTTFl
+            OFYwakpnWURhK2loUXJDUXFxQ3M0Vm8KjpgW8PT4BGzSvd6Dd/pm51cgjNbgUJbK
+            To4C3xQ8RtiALi02vMNwqrB7OFFRsHRlyXJH9Qep6x9KxRrZjJ5q4g==
+            -----END AGE ENCRYPTED FILE-----
+    lastmodified: "2026-12-07T04:17:55Z"
+    mac: ENC[AES256_GCM,data:L3nvp7toBzNTW7GCJTvKy5nUZEfQFaj3yulEfJsNdFgYTu9XNHkQ94jAeB3pbQmFiBNRHhp41WAu3LAqzoJ/P7yzcSk8qhRGUW7cB1n+n81kq7oXrJhU8kxmq2EcXM9WkRoal5voxtp835moRZs3XXJ9dzhX9SGcBK6JvbW07tU=,iv:3CBp/JwEmVawvKBHULXqdE9Ljx/Qg3JjR+6OPOhdSWQ=,tag:C9CZuOfsQH0qkw7XmeWk8A==,type:str]
+    pgp: []
+    encrypted_regex: ^(data|stringData)$
+    version: 3.9.0
