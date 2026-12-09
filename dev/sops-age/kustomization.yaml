@@ -1,0 +1,9 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - forgejo-admin.yaml
+  - forgejo-postgres.yaml
+  - keycloak-admin.yaml
+  - keycloak-postgres.yaml
+  - postgres.yaml
+  - ssh-credentials.yaml
